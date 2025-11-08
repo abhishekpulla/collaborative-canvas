@@ -5,10 +5,8 @@ A **multi-user real-time drawing application** where multiple users can draw tog
 Built with **Vanilla JavaScript, HTML5 Canvas, Node.js, and Socket.io**, this project showcases frontend–backend event coordination, efficient canvas rendering, and real-time state management.
 
 ---
-
 ## 🌐 Live Demo
-Try it here (after deployment):  
-👉 [https://collaborative-canvas.onrender.com](https://collaborative-canvas.onrender.com)
+👉 [https://collaborative-canvas-1-q43g.onrender.com](https://collaborative-canvas-1-q43g.onrender.com)
 
 ---
 
